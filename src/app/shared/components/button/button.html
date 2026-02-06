@@ -1,0 +1,7 @@
+<button
+  type="button"
+  class="form__button"
+  [disabled]="isDisabled()"
+  (click)="onClickEvent($event)">
+  <ng-content></ng-content>
+</button>

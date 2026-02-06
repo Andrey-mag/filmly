@@ -1,0 +1,48 @@
+.form {
+  &__control {
+    display: flex;
+    align-items: center;
+    background-color: #7676801f;
+    border-radius: 16px;
+    padding: 12px 6px 12px 12px;
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.08) 1.08%;
+  }
+
+  &__input {
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+    border-radius: 12px;
+    padding-left: 10px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    color: #b0b0b0;
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 16px;
+
+    &::placeholder {
+      color: #a0a0a0;
+      opacity: 0.7;
+    }
+  }
+
+  &__icon {
+    width: 30px;
+    height: 30px;
+    padding-right: 1rem;
+  }
+
+  &__icon-password-wrapper {
+    padding-right: 1rem;
+  }
+
+  &__password-btn {
+    width: 30px;
+    height: 30px;
+    background-color: transparent;
+    border: transparent;
+  }
+}

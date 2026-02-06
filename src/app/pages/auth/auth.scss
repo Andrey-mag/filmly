@@ -1,0 +1,34 @@
+.auth {
+  &__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+  }
+
+  &__title {
+    margin-bottom: 9px;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 33px;
+  }
+
+  &__form {
+    margin-top: 39px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 17px;
+  }
+
+  &__button {
+    margin-top: 9px;
+  }
+}
+
+.input-field {
+  width: 390px;
+}

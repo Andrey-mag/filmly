@@ -1,0 +1,29 @@
+<div class="form__control">
+  @if(iconUrl()) {
+  <div class="from__icon">
+    <img [src]="iconUrl()" width="30" height="30" alt="icon" />
+  </div>
+  }
+
+  <input
+    class="form__input"
+    [formControl]="control()"
+    [type]="isViewPass() ? type() : 'text'"
+    [placeholder]="placeholder()"
+    [disabled]="disabled()"
+  />
+
+  @if(type() === 'password') {
+  <div class="form__icon-password-wrapper">
+    @if(isViewPass()) {
+    <button class="form__password-btn" (click)="changeViewField()">
+      <img src="icons/eye.svg" width="30" height="30" alt="icon" />
+    </button>
+    } @else {
+    <button class="form__password-btn" (click)="changeViewField()">
+      <img src="icons/eye-closed.svg" width="30" height="30" alt="icon" />
+    </button>
+    }
+  </div>
+  }
+</div>
